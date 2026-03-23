@@ -1,110 +1,167 @@
-### Tela 1 – Inserção de telefone
+##  Objetivo
 
-* Usuário informa o número de celular
-* Entrada via teclado numérico
-* Botão: Continuar
+Apresentar o protótipo das telas do sistema Frucasa, representando o fluxo de assinatura de feira semanal.
+
+##  Tela 1 – Inserção de Telefone
+
+**Descrição:**  
+O usuário informa seu número de celular para iniciar o processo de assinatura.
+
+**Elementos da tela:**
+- Campo: DDD + Telefone  
+- Entrada via teclado numérico  
+- Botão: Continuar  
 
 <img width="341" height="171" alt="image" src="https://github.com/user-attachments/assets/c72981dd-7c2c-4a44-b993-980dc67a7951" />
 
 ***
 
-### Tela 2 – Seleção de Plano (Opção 1 e 2)
+##  Tela 2 – Seleção de Plano
 
-* Exibição de planos disponíveis
-* Botões: Selecionar
-* Resumo da cesta
-* Botão: Continuar
+**Descrição:**  
+O sistema apresenta os planos disponíveis para assinatura.
+
+**Elementos da tela:**
+- Lista de planos (semanal, quinzenal, mensal)  
+- Botões: Selecionar  
+- Resumo da cesta  
+- Botão: Continuar  
 
 <img width="168" height="322" alt="image" src="https://github.com/user-attachments/assets/662dfc84-b6b5-4c1b-9acf-4ef46c4788de" />
 
 ***
 
-### Tela 3 – selecione os itens
+##  Tela 3 – Seleção de Itens
 
-* Escolha a quantidade de itens disponíveis de acordo com o plano
-* confirmação dos itens escolhidos
+**Descrição:**  
+O usuário seleciona os itens disponíveis de acordo com o plano escolhido, definindo as quantidades desejadas.
+
+**Elementos da tela:**
+- Lista de itens (legumes, frutas ou verduras)
+- Controle de quantidade (+ / -)
+- Botão: Continuar
 
 <img width="161" height="351" alt="image" src="https://github.com/user-attachments/assets/3831235a-74b5-4006-ab1f-a4922e384eff" />
 
 ***
 
-### Tela 4 – Confirmação da Cesta
+##  Tela 4 – Confirmação da Cesta
 
-* Lista de legumes e frutas
-* Itens selecionados com check
-* Botão: Continuar
+**Descrição:**  
+O sistema apresenta o resumo da cesta com os itens selecionados para conferência antes da finalização.
+
+**Elementos da tela:**
+- Lista de legumes e frutas selecionados
+- Indicação visual (check) dos itens
+- Exibição de valores
+- Botão: Continuar
 
 <img width="223" height="465" alt="image" src="https://github.com/user-attachments/assets/d15fabcd-fcc7-46c4-b935-237482538084" />
 
 ***
 
-### Tela 5 - Escolha de Endereço (Lista)
+##  Tela 5 – Escolha de Endereço
 
-* Lista de endereços cadastrados
-* Botão: Adicionar endereço
+**Descrição:**  
+O usuário seleciona um endereço de entrega previamente cadastrado ou adiciona um novo endereço.
+
+**Elementos da tela:**
+- Lista de endereços cadastrados
+- Botão: Adicionar endereço
+- Opção de cadastrar novo endereço
+- Botão: Continuar
 
 <img width="176" height="363" alt="image" src="https://github.com/user-attachments/assets/68806ca1-3286-4432-abbf-2ac2d514e27c" />
 
 ***
 
-### Tela 6 – Cadastro de Novo Endereço
+## Tela 6 – Cadastro de Novo Endereço
 
-* Campos:
-* CEP
-* Rua
-* Número
-* Complemento
-* Cidade
-* Estado
-* Botão: Continuar
+**Descrição:**  
+O usuário cadastra um novo endereço para entrega.
+
+**Campos:**
+- CEP  
+- Rua  
+- Número  
+- Complemento  
+- Cidade  
+- Estado  
+
+**Ação:**
+- Botão: Salvar
 
 <img width="161" height="351" alt="image" src="https://github.com/user-attachments/assets/c4e07417-99ca-402d-a6ef-58ae9768c12c" />
 
 ***
-### Tela 7 – Detalhes do Plano
+##  Tela 7 – Detalhes do Plano
 
-* Itens incluídos no plano
-* Lista de frutas e legumes
-* Botão: Continuar
+**Descrição:**  
+O sistema apresenta os itens incluídos no plano selecionado.
+
+**Elementos da tela:**
+- Lista de frutas e legumes  
+- Itens incluídos no plano  
+- Botão: Continuar
 
 <img width="220" height="438" alt="image" src="https://github.com/user-attachments/assets/f61edf79-f829-463c-ae81-ce575dda87c4" />
 
 ***
 
-### Tela 8 – Escolha de Endereço e Horário
-* Endereço selecionado
-* Opção de escolher dia de entrega
-* Botão: Continuar
+##  Tela 8 – Escolha de Endereço e Horário
+
+**Descrição:**  
+O usuário define o endereço de entrega e seleciona o dia e horário.
+
+**Elementos da tela:**
+- Endereço selecionado  
+- Escolha do dia de entrega  
+- Escolha do horário  
+- Botão: Continuar
 
 <img width="179" height="386" alt="image" src="https://github.com/user-attachments/assets/6bc8bebb-4d70-4228-9250-039000fc6697" />
 
 ***
+##  Tela 9 – Configuração de Entrega
 
-### Tela 9 – Configuração de Entrega
-* Escolha de:
-* Dia
-* Frequência
-* Botão: Salvar
+**Descrição:**  
+O usuário configura os detalhes finais da entrega.
+
+**Elementos da tela:**
+- Seleção do dia  
+- Seleção da frequência  
+- Botão: Salvar
 
 <img width="171" height="387" alt="image" src="https://github.com/user-attachments/assets/fe6c9829-3047-4257-909c-181eba16568b" />
 
 ***
 
-### Tela 10 – Pagamento
-* Resumo final do pedido
-* Subtotal
-* Total
-* Botão: Finalizar compra
+##  Tela 10 – Pagamento
+
+**Descrição:**  
+O usuário informa os dados de pagamento para finalizar a assinatura.
+
+**Elementos da tela:**
+- Resumo final do pedido  
+- Subtotal  
+- Total  
+- Dados do cartão  
+- Botão: Finalizar compra
 
 <img width="254" height="520" alt="image" src="https://github.com/user-attachments/assets/9e96e9f7-7c56-4b30-a5e9-a989bf0cbe06" />
 
-***
 
-### Tela 11 - Pagamento finalizado + NUM de Protocolo 
-* Mensagem confirmando pagamento
-* Apresenta o numero de protocolo da compra
-* Enviado tanto por SMS quanto por WhatsApp
 
+##  Tela 11 – Confirmação de Pagamento
+
+**Descrição:**  
+O sistema confirma a realização do pagamento e exibe o número de protocolo.
+
+**Elementos da tela:**
+- Mensagem de confirmação  
+- Número do protocolo  
+- Informações da entrega  
+- Notificação enviada via SMS e WhatsApp
 <img width="248" height="493" alt="image" src="https://github.com/user-attachments/assets/1f20e21d-2d1d-4f8f-94e1-566429008de2" />
 
 
