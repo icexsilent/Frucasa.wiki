@@ -1,6 +1,7 @@
-##  Objetivo
+##  Visão Geral do Fluxo
 
-Apresentar o protótipo das telas do sistema Frucasa, representando o fluxo de assinatura de feira semanal.
+O fluxo apresentado representa o processo completo de assinatura do serviço Frucasa, desde a identificação do usuário até a confirmação do pagamento e geração de protocolo.
+
 
 ##  Tela 1 – Inserção de Telefone
 
