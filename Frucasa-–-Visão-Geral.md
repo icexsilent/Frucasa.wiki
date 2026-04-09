@@ -9,3 +9,5 @@ Este documento tem como objetivo apresentar e detalhar os requisitos do sistema 
 A proposta é descrever de forma clara e estruturada o comportamento externo do sistema, incluindo suas principais funcionalidades, bem como especificar os requisitos não funcionais, restrições de projeto e demais aspectos relevantes para o seu desenvolvimento.
 
 Dessa forma, busca-se fornecer uma visão geral abrangente do sistema, servindo como base para a implementação, validação e evolução da solução.
+
+Proxima página: https://github.com/icexsilent/Frucasa/wiki/Diagrama-de-classe-de-dominio
