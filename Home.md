@@ -10,6 +10,8 @@ A proposta é descrever de forma clara e estruturada o comportamento externo do 
 
 Dessa forma, busca-se fornecer uma visão geral abrangente do sistema, servindo como base para a implementação, validação e evolução da solução.
 
+
+
 link de apresentação do projeto:
 
 Próxima página sugerida: https://github.com/icexsilent/Frucasa/wiki/Diagrama-de-classe-de-dominio
