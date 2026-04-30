@@ -166,6 +166,6 @@ O sistema confirma a realização do pagamento e exibe o número de protocolo.
 <img width="171" height="387" alt="image" src="https://github.com/user-attachments/assets/1f20e21d-2d1d-4f8f-94e1-566429008de2" />
 
 
-# Links:
+## Links:
 
 Link da próxima página sugerido: https://github.com/icexsilent/Frucasa/wiki/Diagrama-de-sequ%C3%AAncia
