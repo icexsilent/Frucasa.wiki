@@ -1,5 +1,3 @@
-# Diagrama de Casos de Uso - Frucasa
-
 ## Visão Geral
 
 O **Diagrama de Casos de Uso** apresenta as principais funcionalidades do sistema **Frucasa - Sistema de Assinatura de Cestas**. Ele identifica os atores envolvidos e como eles interagem com o sistema, destacando o fluxo central do negócio.
