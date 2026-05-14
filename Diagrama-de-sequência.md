@@ -51,3 +51,9 @@ O sistema retorna uma confirmação ao cliente informando que a entrega foi gera
 - **PedidoEntrega**: Registro específico de cada entrega.
 - **Pagamento**: Controle financeiro da entrega.
 - **Produto**: Itens disponíveis para compor a cesta.
+
+---
+
+## Links:
+
+Link da próxima página sugerida: https://github.com/icexsilent/Frucasa/wiki/Diagrama-de-casos-de-uso
