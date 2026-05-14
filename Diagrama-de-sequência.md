@@ -2,7 +2,7 @@
 
 Este diagrama ilustra o **fluxo principal** de geração automática de uma entrega no sistema Frucasa, ou seja, o processo que ocorre quando chega o dia programado para enviar uma nova cesta ao assinante.
 
-<img width="1465" height="638" alt="image" src="https://github.com/user-attachments/assets/bb834124-834a-4666-9085-46530d2cf0e8" />
+<img width="1770" height="638" alt="image" src="https://github.com/user-attachments/assets/bb834124-834a-4666-9085-46530d2cf0e8" />
 
 ### Objetivo do Fluxo
 Representar como o sistema, a partir de uma **Assinatura ativa**, gera automaticamente um `PedidoEntrega`, monta a cesta correspondente, cria os itens e registra o pagamento pendente.
