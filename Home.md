@@ -15,4 +15,6 @@ Dessa forma, busca-se fornecer uma visão geral abrangente do sistema, servindo 
 
 link de apresentação do projeto: https://youtu.be/ajR0vLKDQ4k?si=tuKRXcIKSwabeYxC
 
+Link de apresentação do código: https://www.youtube.com/watch?v=ZGRqhruUoJE
+
 Próxima página sugerida: https://github.com/icexsilent/Frucasa/wiki/Diagrama-de-classe-de-dom%C3%ADnio-do-projeto-Frucasa
